@@ -1,0 +1,74 @@
+OUTPOST
+=======
+
+This drive is a complete offline computing environment. It does not need
+internet access for normal use.
+
+What is on this drive
+---------------------
+OUTPOST/START_HERE.txt     this file
+OUTPOST/project/           source, CLI, and manifests
+OUTPOST/models/            local AI models
+OUTPOST/inference/         llama.cpp for macOS, Windows, and Linux
+OUTPOST/runtimes/          portable Python, Node.js, and SQLite
+OUTPOST/tools/             OpenCode, Kiwix, and Git for Windows
+OUTPOST/packages/          offline Python and Node packages
+OUTPOST/knowledge/         Wikipedia and practical references
+OUTPOST/docs/              full documentation
+
+If this computer already has Python 3
+------------------------------------
+  cd to this drive's OUTPOST/project directory
+  python3 outpost.py doctor
+  python3 outpost.py status
+
+If this computer does not have Python
+-------------------------------------
+macOS or Linux:
+  sh OUTPOST/scripts/bootstrap.sh doctor
+
+Windows:
+  powershell -ExecutionPolicy Bypass -File OUTPOST\scripts\bootstrap.ps1 doctor
+
+The bootstrap script extracts a portable Python archive from this drive
+into a local working directory under your home folder. Large models stay
+on the USB drive.
+
+Start an AI model
+-----------------
+Apple Silicon Mac with 32 GB RAM:
+  python3 outpost.py serve muse
+
+Smaller machine:
+  python3 outpost.py serve gemma
+
+Then open:
+  http://127.0.0.1:8080
+
+The API is:
+  http://127.0.0.1:8080/v1
+
+Interactive terminal chat:
+  python3 outpost.py chat gemma
+
+Open Wikipedia
+--------------
+  python3 outpost.py wiki
+  then open http://127.0.0.1:8081
+
+Verify this drive
+-----------------
+  python3 outpost.py verify
+
+Recover or rebuild the other drive
+----------------------------------
+Attach both drives, then:
+  python3 outpost.py sync
+
+Read OUTPOST/docs/RECOVERY.md for a damaged installation.
+
+Safety
+------
+AI answers are not a substitute for manuals, codes, or trained help.
+For medical, electrical, water, fuel, or structural work, use the
+reference library and qualified assistance.

@@ -1,0 +1,10 @@
+{
+  "bind_host": "127.0.0.1",
+  "bind_port": 8080,
+  "load_one_model": true,
+  "profiles": {
+    "ram_32gb": { "ctx": 8192, "ngl_apple_silicon": 999, "ngl_cpu": 0 },
+    "ram_16gb": { "ctx": 4096, "ngl_apple_silicon": 999, "ngl_cpu": 0 },
+    "ram_8gb": { "ctx": 2048, "ngl_apple_silicon": 0, "ngl_cpu": 0 }
+  }
+}

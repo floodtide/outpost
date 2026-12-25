@@ -1,0 +1,30 @@
+{
+  "resolved_at": "2026-12-24",
+  "notes": "Pinned top-level packages only. Wheelhouses and the npm cache are built during provision and stored on the drives. Transitive dependencies are included at build time.",
+  "python": [
+    "requests",
+    "httpx",
+    "numpy",
+    "pandas",
+    "scipy",
+    "matplotlib",
+    "pillow",
+    "beautifulsoup4",
+    "fastapi",
+    "uvicorn",
+    "pytest",
+    "pydantic"
+  ],
+  "python_pins": {},
+  "node": [
+    "typescript",
+    "tsx",
+    "express",
+    "vite",
+    "vue",
+    "zod",
+    "vitest"
+  ],
+  "node_pins": {},
+  "assets": []
+}

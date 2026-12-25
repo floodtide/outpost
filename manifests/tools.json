@@ -1,0 +1,177 @@
+{
+  "resolved_at": "2026-12-24",
+  "llama_cpp": {
+    "repo": "https://github.com/ggml-org/llama.cpp",
+    "primary_release": "b13705",
+    "primary_commit": "b3c478156041f545dc4f36a036e1a283ccac62b2",
+    "intel_macos_release": "b13171",
+    "intel_macos_commit": "88405c1afe4557e6e90e078650d94d61a3a568aa",
+    "notes": "b13705 is a nightly pre-release published 2026-12-24. CUDA and Vulkan profiles are omitted from version one."
+  },
+  "opencode": {
+    "repo": "https://github.com/anomalyco/opencode",
+    "version": "v2.6.7"
+  },
+  "kiwix": {
+    "tools_version": "4.0.0",
+    "notes": "kiwix-serve and related CLI tools. Desktop GUI packages are optional."
+  },
+  "git": {
+    "windows": "MinGit 2.56.1.2",
+    "macos_linux": "No official portable Git binary is bundled for macOS or Linux in version one; use the system Git or the Windows MinGit build on Windows."
+  },
+  "assets": [
+    {
+      "id": "llama-macos-arm64",
+      "filename": "llama-b13705-bin-macos-arm64.tar.gz",
+      "dest": "inference/macos-arm64",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-bin-macos-arm64.tar.gz",
+      "size_bytes": 17924521,
+      "sha256": "c22fa36c7808c080f6a859d7e4d532b1fa032f364b22249d04e04ff60c015d71",
+      "version": "b13705",
+      "license": "MIT"
+    },
+    {
+      "id": "llama-macos-x64",
+      "filename": "llama-b13171-bin-macos-x64.tar.gz",
+      "dest": "inference/macos-x64",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-macos-x64.tar.gz",
+      "size_bytes": 12864698,
+      "sha256": "bae9cd399cb4d676a85c736edbc7c0ef4e186a5be615efd0b8d17bdaaff04b86",
+      "version": "b13171",
+      "license": "MIT"
+    },
+    {
+      "id": "llama-linux-x64",
+      "filename": "llama-b13705-bin-ubuntu-x64.tar.gz",
+      "dest": "inference/linux-x64",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-bin-ubuntu-x64.tar.gz",
+      "size_bytes": 24832066,
+      "sha256": "64bcfdbe8ceec635bfec489b96963fa1e06d05a88ef6eb2a94a60ce2348a051b",
+      "version": "b13705",
+      "license": "MIT"
+    },
+    {
+      "id": "llama-windows-x64",
+      "filename": "llama-b13705-bin-win-cpu-x64.zip",
+      "dest": "inference/windows-x64",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-bin-win-cpu-x64.zip",
+      "size_bytes": 27791932,
+      "sha256": "e22b3086758fb63226ac850f2e64de38128ec833290147c8cc0d4c27d11c3826",
+      "version": "b13705",
+      "license": "MIT"
+    },
+    {
+      "id": "llama-ui",
+      "filename": "llama-b13705-ui.tar.gz",
+      "dest": "inference",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-ui.tar.gz",
+      "size_bytes": 2771082,
+      "sha256": "ccb2411bf0c052aecd76981b746bdea688025592c430e70928a63eb484840218",
+      "version": "b13705",
+      "license": "MIT"
+    },
+    {
+      "id": "llama-source",
+      "filename": "llama.cpp-b13705.tar.gz",
+      "dest": "inference",
+      "url": "https://github.com/ggml-org/llama.cpp/archive/refs/tags/b13705.tar.gz",
+      "size_bytes": null,
+      "sha256": null,
+      "version": "b13705",
+      "license": "MIT",
+      "optional": true,
+      "notes": "Source archive for rebuilding llama.cpp on Intel Macs. Size and hash recorded after download."
+    },
+    {
+      "id": "opencode-macos-arm64",
+      "filename": "opencode-darwin-arm64.zip",
+      "dest": "tools/opencode",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-arm64.zip",
+      "size_bytes": 113797936,
+      "sha256": "d9e33dc8611784f98bfdf290a43fa3cd08c6c3da81e241bea583fe09c728ce51",
+      "version": "v2.6.7",
+      "license": "MIT"
+    },
+    {
+      "id": "opencode-macos-x64",
+      "filename": "opencode-darwin-x64.zip",
+      "dest": "tools/opencode",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-x64.zip",
+      "size_bytes": 114055924,
+      "sha256": "b13e35a091aa5660a878ec47f572665c954259de610bdcbbe8377f2a6ee9350c",
+      "version": "v2.6.7",
+      "license": "MIT"
+    },
+    {
+      "id": "opencode-linux-x64",
+      "filename": "opencode-linux-x64.tar.gz",
+      "dest": "tools/opencode",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64.tar.gz",
+      "size_bytes": 129773307,
+      "sha256": "528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217",
+      "version": "v2.6.7",
+      "license": "MIT"
+    },
+    {
+      "id": "opencode-windows-x64",
+      "filename": "opencode-windows-x64.zip",
+      "dest": "tools/opencode",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64.zip",
+      "size_bytes": 131273528,
+      "sha256": "f0714eb89b2dc8390b75f1a739f7ac6bd1a873b046db6673672dd9d8d939f1c2",
+      "version": "v2.6.7",
+      "license": "MIT"
+    },
+    {
+      "id": "kiwix-macos-arm64",
+      "filename": "kiwix-tools_macos-arm64-4.0.0.tar.gz",
+      "dest": "tools/kiwix/macos-arm64",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_macos-arm64-4.0.0.tar.gz",
+      "size_bytes": 9962585,
+      "md5": "da8385a8a8270b367288def6ffaea08e",
+      "version": "4.0.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "kiwix-macos-x64",
+      "filename": "kiwix-tools_macos-x86_64-4.0.0.tar.gz",
+      "dest": "tools/kiwix/macos-x64",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_macos-x86_64-4.0.0.tar.gz",
+      "size_bytes": 10650561,
+      "md5": "5044770f2d8a01c662a15b4fab0f54a2",
+      "version": "4.0.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "kiwix-linux-x64",
+      "filename": "kiwix-tools_linux-x86_64-4.0.0.tar.gz",
+      "dest": "tools/kiwix/linux-x64",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_linux-x86_64-4.0.0.tar.gz",
+      "size_bytes": 35620502,
+      "md5": "8518447992db1dbfc342609f820e22d8",
+      "version": "4.0.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "kiwix-windows-x64",
+      "filename": "kiwix-tools_win-x86_64-4.0.0.zip",
+      "dest": "tools/kiwix/windows-x64",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_win-x86_64-4.0.0.zip",
+      "size_bytes": 18350233,
+      "md5": "552d096fcf598104c08687f8fa0c1173",
+      "version": "4.0.0",
+      "license": "GPL-3.0"
+    },
+    {
+      "id": "git-windows-x64",
+      "filename": "MinGit-2.56.1.2-64-bit.zip",
+      "dest": "tools/git",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip",
+      "size_bytes": 52686313,
+      "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
+      "version": "2.56.1.2",
+      "license": "GPL-2.0"
+    }
+  ]
+}

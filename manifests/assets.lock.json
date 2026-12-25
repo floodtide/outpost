@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-12-25T07:44:12.801308+00:00",
+  "notes": "Filled after successful downloads. Records local SHA-256, size, source URL, and verification time.",
+  "assets": {
+    "llama-ui": {
+      "filename": "llama-b13705-ui.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-ui.tar.gz",
+      "size_bytes": 2771082,
+      "sha256": "ccb2411bf0c052aecd76981b746bdea688025592c430e70928a63eb484840218",
+      "skipped": false
+    },
+    "sqlite-linux-x64": {
+      "filename": "sqlite-tools-linux-x64-3550000.zip",
+      "url": "https://www.sqlite.org/2026/sqlite-tools-linux-x64-3550000.zip",
+      "size_bytes": 2782892,
+      "sha256": "77e83378033c617c880d5ee6973a4900118193d2ab5003992b7094e82f48aa59",
+      "skipped": false
+    },
+    "sqlite-macos-arm64": {
+      "filename": "sqlite-tools-osx-arm64-3550000.zip",
+      "url": "https://www.sqlite.org/2026/sqlite-tools-osx-arm64-3550000.zip",
+      "size_bytes": 2890564,
+      "sha256": "46953198ba5d158507d41b518c8e7aa5621e5ceb9da19f128f18b9f90195e9eb",
+      "skipped": false
+    },
+    "sqlite-macos-x64": {
+      "filename": "sqlite-tools-osx-x64-3550000.zip",
+      "url": "https://www.sqlite.org/2026/sqlite-tools-osx-x64-3550000.zip",
+      "size_bytes": 3038231,
+      "sha256": "ea43c3d8c308e1e37d12fa17266f5b40fa3d05e8159a7466e8e4d50eb0307756",
+      "skipped": false
+    },
+    "sqlite-windows-x64": {
+      "filename": "sqlite-tools-win-x64-3550000.zip",
+      "url": "https://www.sqlite.org/2026/sqlite-tools-win-x64-3550000.zip",
+      "size_bytes": 4676892,
+      "sha256": "dc37d68b0009281e489531dbd76b078161e5d002a08056ec4f79e6e31542ebfe",
+      "skipped": false
+    },
+    "kiwix-macos-arm64": {
+      "filename": "kiwix-tools_macos-arm64-4.0.0.tar.gz",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_macos-arm64-4.0.0.tar.gz",
+      "size_bytes": 9962585,
+      "sha256": "05517a349f61a4166e8311ed2c7dff067e9055d6c91016c8e10918e4be1f4af9",
+      "skipped": false
+    },
+    "kiwix-macos-x64": {
+      "filename": "kiwix-tools_macos-x86_64-4.0.0.tar.gz",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_macos-x86_64-4.0.0.tar.gz",
+      "size_bytes": 10650561,
+      "sha256": "ee5cc55bbfc19e53de363f7522d766327e2ffe7ce1c51a5dfa780dd7268c0fa4",
+      "skipped": false
+    },
+    "sqlite-docs": {
+      "filename": "sqlite-doc-3550000.zip",
+      "url": "https://www.sqlite.org/2026/sqlite-doc-3550000.zip",
+      "size_bytes": 12010735,
+      "sha256": "f45c334b2aa3757769420d6a0144cdcacb84a3d30afcfb11b11ff44c6a87b858",
+      "skipped": false
+    },
+    "python-docs": {
+      "filename": "python-3.13-docs-html.zip",
+      "url": "https://docs.python.org/3.13/archives/python-3.13-docs-html.zip",
+      "size_bytes": 12107293,
+      "sha256": "11a414e7d5187c50388a8b5ccaddd32692fbb6754e13eb2b4a0ed4005422ef2e",
+      "skipped": false
+    },
+    "llama-macos-x64": {
+      "filename": "llama-b13171-bin-macos-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-macos-x64.tar.gz",
+      "size_bytes": 12864698,
+      "sha256": "bae9cd399cb4d676a85c736edbc7c0ef4e186a5be615efd0b8d17bdaaff04b86",
+      "skipped": false
+    },
+    "llama-macos-arm64": {
+      "filename": "llama-b13705-bin-macos-arm64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-bin-macos-arm64.tar.gz",
+      "size_bytes": 17924521,
+      "sha256": "c22fa36c7808c080f6a859d7e4d532b1fa032f364b22249d04e04ff60c015d71",
+      "skipped": false
+    },
+    "kiwix-windows-x64": {
+      "filename": "kiwix-tools_win-x86_64-4.0.0.zip",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_win-x86_64-4.0.0.zip",
+      "size_bytes": 18350233,
+      "sha256": "cb825b9207b59932787901fed21f9dae3af0aaef98e61d3dfba27d8f98bad168",
+      "skipped": false
+    },
+    "zimgit-water": {
+      "filename": "zimgit-water_en_2024-08.zim",
+      "url": "https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim",
+      "size_bytes": 20924451,
+      "sha256": "392c7bc970a44fddd61dd17f6eabf1f4e21936f2d5c27c83093e1dc475cb56b6",
+      "skipped": false
+    },
+    "python-macos-x64": {
+      "filename": "cpython-3.13.18+20261215-x86_64-apple-darwin-install_only.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18+20261215-x86_64-apple-darwin-install_only.tar.gz",
+      "size_bytes": 22619323,
+      "sha256": "7acd7e68e2acfc14a3ef90b9b542083a098cd2a34372827cc3169482b7516391",
+      "skipped": false
+    },
+    "python-macos-arm64": {
+      "filename": "cpython-3.13.18+20261215-aarch64-apple-darwin-install_only.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18+20261215-aarch64-apple-darwin-install_only.tar.gz",
+      "size_bytes": 23102466,
+      "sha256": "181427362c2020b901e316118aecf7f1c8960a5cba34981c597e2dde35b01793",
+      "skipped": false
+    },
+    "llama-linux-x64": {
+      "filename": "llama-b13705-bin-ubuntu-x64.tar.gz",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-bin-ubuntu-x64.tar.gz",
+      "size_bytes": 24832066,
+      "sha256": "64bcfdbe8ceec635bfec489b96963fa1e06d05a88ef6eb2a94a60ce2348a051b",
+      "skipped": false
+    },
+    "llama-windows-x64": {
+      "filename": "llama-b13705-bin-win-cpu-x64.zip",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13705/llama-b13705-bin-win-cpu-x64.zip",
+      "size_bytes": 27791932,
+      "sha256": "e22b3086758fb63226ac850f2e64de38128ec833290147c8cc0d4c27d11c3826",
+      "skipped": false
+    },
+    "node-linux-x64": {
+      "filename": "node-v26.15.1-linux-x64.tar.xz",
+      "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-linux-x64.tar.xz",
+      "size_bytes": 34979808,
+      "sha256": "382e7f8a496c242fcfa2063d23d7904cb5b0629a6cb059e26548f047511e41ae",
+      "skipped": false
+    },
+    "kiwix-linux-x64": {
+      "filename": "kiwix-tools_linux-x86_64-4.0.0.tar.gz",
+      "url": "https://download.kiwix.org/release/kiwix-tools/kiwix-tools_linux-x86_64-4.0.0.tar.gz",
+      "size_bytes": 35620502,
+      "sha256": "15c1737f506181916b5c1785eec82b0ebb8f0a8b0fece821de2e25d3c83128e5",
+      "skipped": false
+    },
+    "node-windows-x64": {
+      "filename": "node-v26.15.1-win-x64.zip",
+      "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-win-x64.zip",
+      "size_bytes": 41382715,
+      "sha256": "d2547f11d5f9b9d227c73ae32ce7c47ea9acfdf1fe77421268909c5e0c37de1e",
+      "skipped": false
+    },
+    "python-windows-x64": {
+      "filename": "cpython-3.13.18+20261215-x86_64-pc-windows-msvc-install_only.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18+20261215-x86_64-pc-windows-msvc-install_only.tar.gz",
+      "size_bytes": 48533034,
+      "sha256": "92289fa6f7d1a60d0f2d16518af4e18061a6a2f9408876ff8b74a7c7e87c212b",
+      "skipped": false
+    },
+    "git-windows-x64": {
+      "filename": "MinGit-2.56.1.2-64-bit.zip",
+      "url": "https://github.com/git-for-windows/git/releases/download/v2.56.1.windows.2/MinGit-2.56.1.2-64-bit.zip",
+      "size_bytes": 52686313,
+      "sha256": "e9a9cad9be796c049d2bf709aadb728d85615011675b8e0c67548bda66f30d28",
+      "skipped": false
+    },
+    "node-macos-arm64": {
+      "filename": "node-v26.15.1-darwin-arm64.tar.gz",
+      "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-arm64.tar.gz",
+      "size_bytes": 58495756,
+      "sha256": "61736b6519adcc3142aba5a7cffe0763cd750f96b58a27ea4c95f109d9fe6515",
+      "skipped": false
+    },
+    "node-macos-x64": {
+      "filename": "node-v26.15.1-darwin-x64.tar.gz",
+      "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1-darwin-x64.tar.gz",
+      "size_bytes": 60010689,
+      "sha256": "e03baed9ebdf74d98987bff133984d3546458ace517fe6669c6e995ff0c61a32",
+      "skipped": false
+    },
+    "python-linux-x64": {
+      "filename": "cpython-3.13.18+20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.13.18+20261215-x86_64-unknown-linux-gnu-install_only.tar.gz",
+      "size_bytes": 67613864,
+      "sha256": "f047c0214cc4e037b2189b0d48be9e499bb51d8342fe981d4584b2e1414f9740",
+      "skipped": false
+    },
+    "survivors-en": {
+      "filename": "survivors_en_all_maxi_2026-12.zim",
+      "url": "https://download.kiwix.org/zim/other/survivors_en_all_maxi_2026-12.zim",
+      "size_bytes": 94953430,
+      "sha256": "9748180941e5fa65b336d1a4f0080dd405d64052d13e60ed998fc0e0a89442e6",
+      "skipped": false
+    },
+    "opencode-macos-arm64": {
+      "filename": "opencode-darwin-arm64.zip",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-arm64.zip",
+      "size_bytes": 113797936,
+      "sha256": "d9e33dc8611784f98bfdf290a43fa3cd08c6c3da81e241bea583fe09c728ce51",
+      "skipped": false
+    },
+    "opencode-macos-x64": {
+      "filename": "opencode-darwin-x64.zip",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-darwin-x64.zip",
+      "size_bytes": 114055924,
+      "sha256": "b13e35a091aa5660a878ec47f572665c954259de610bdcbbe8377f2a6ee9350c",
+      "skipped": false
+    },
+    "opencode-linux-x64": {
+      "filename": "opencode-linux-x64.tar.gz",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-linux-x64.tar.gz",
+      "size_bytes": 129773307,
+      "sha256": "528ca8f31e1260ac12e3a1898227637fec5254fd0286f0b56dbe740b8ba87217",
+      "skipped": false
+    },
+    "node-source-docs": {
+      "filename": "node-v26.15.1.tar.gz",
+      "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1.tar.gz",
+      "size_bytes": 130843924,
+      "sha256": "3808a6e303b9b02b02e559560489b21ea4e893defa0fbe2e99340ca551b928aa",
+      "skipped": false
+    },
+    "opencode-windows-x64": {
+      "filename": "opencode-windows-x64.zip",
+      "url": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-windows-x64.zip",
+      "size_bytes": 131273528,
+      "sha256": "f0714eb89b2dc8390b75f1a739f7ac6bd1a873b046db6673672dd9d8d939f1c2",
+      "skipped": false
+    },
+    "appropedia-en": {
+      "filename": "appropedia_en_all_maxi_2026-02.zim",
+      "url": "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim",
+      "size_bytes": 581641351,
+      "sha256": "dcf200ba723c27397e1c9a2e4891ff91fa13993df1fa285315190d8525a53469",
+      "skipped": false
+    },
+    "wikipedia-en-physics": {
+      "filename": "wikipedia_en_physics_maxi_2026-10.zim",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_physics_maxi_2026-10.zim",
+      "size_bytes": 911983158,
+      "sha256": "2751c32efda00e18093e7ff4934269fcf916b6f0c7e5f2304efa83699d25442f",
+      "skipped": false
+    },
+    "wikipedia-en-mathematics": {
+      "filename": "wikipedia_en_mathematics_maxi_2026-12.zim",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_mathematics_maxi_2026-12.zim",
+      "size_bytes": 979224479,
+      "sha256": "4dd52e0c04faff606d7889c84c6652b9f0b15f7613cceb33e90c555a89ce3abe",
+      "skipped": false
+    },
+    "wikipedia-en-computer": {
+      "filename": "wikipedia_en_computer_maxi_2026-12.zim",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_computer_maxi_2026-12.zim",
+      "size_bytes": 1080883958,
+      "sha256": "37fca94f5884b7de8dbc143dd7a93d4a6b0dd47edff036cf6ab36327a86a5fd7",
+      "skipped": false
+    },
+    "muse-mmproj": {
+      "filename": "mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/resolve/916bf4e6737f6e99751310a7d4c569f21da516aa/mmproj-Muse-Glimmer-1.5-30B-INT4.gguf",
+      "size_bytes": 1664293760,
+      "sha256": "7b7ccaf0d05732d42c6c41add16616086cffdf426c7c55b9460db82429da2827",
+      "skipped": false
+    },
+    "wikipedia-en-medicine": {
+      "filename": "wikipedia_en_medicine_maxi_2026-10.zim",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim",
+      "size_bytes": 1864210320,
+      "sha256": "9a1570f2f346aa18694ee520e0483f19b7447f69e0970e2f727c53ccf0dcc7d6",
+      "skipped": false
+    },
+    "wikibooks-en": {
+      "filename": "wikibooks_en_all_maxi_2026-10.zim",
+      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim",
+      "size_bytes": 4739739728,
+      "sha256": "835014cde2c385f80a6388847fb8962429966a3a64a03b58552f1684cc83e7c8",
+      "skipped": false
+    },
+    "gemma-q4km": {
+      "filename": "gemma-4-12b-it-Q4_K_M.gguf",
+      "url": "https://huggingface.co/unsloth/gemma-4-12b-it-GGUF/resolve/fc034cfff751157913579611efad8462ac1be606/gemma-4-12b-it-Q4_K_M.gguf",
+      "size_bytes": 7121861440,
+      "sha256": "0a270ec9fe6b34f4a0d33992b6135117b484ebc4766ab76b51d4ae8c457e4c42",
+      "skipped": false
+    },
+    "muse-q4k": {
+      "filename": "Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF/resolve/916bf4e6737f6e99751310a7d4c569f21da516aa/Muse-Glimmer-1.5-30B-INT4-Q4_K.gguf",
+      "size_bytes": 15686273440,
+      "sha256": "ded20b3bb3e98b9872a53e6e4c59b4b2e4c77d793c9559ac5c534d415addeb91",
+      "skipped": false
+    },
+    "qwen-q4km": {
+      "filename": "Qwen3.8-27B-UD-Q4_K_M.gguf",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF/resolve/4af51b3542f775b0a8e4b310bfb3f17e01c306c9/Qwen3.8-27B-UD-Q4_K_M.gguf",
+      "size_bytes": 16564259744,
+      "sha256": "1bce504dfecd84153666928a41d8a66706f0158d3a317bc5196b72819d7dc529",
+      "skipped": false
+    },
+    "wikipedia-en-nopic": {
+      "filename": "wikipedia_en_all_nopic_2026-06.zim",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_nopic_2026-06.zim",
+      "size_bytes": 52690706555,
+      "sha256": "441a56d9e05b2d98f8ae9acb7986a513ed47904d73852c92dc6b7d50baa122e5",
+      "skipped": false
+    }
+  }
+}

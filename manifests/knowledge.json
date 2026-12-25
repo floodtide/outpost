@@ -1,0 +1,184 @@
+{
+  "resolved_at": "2026-12-24",
+  "notes": "Wikipedia nopic was selected on 2026-12-24. It fits the initial 123 GB drive budget tightly. Monthly replacement cannot keep the old and new nopic files side by side while also reserving 10 GiB.",
+  "wikipedia_preferred": "wikipedia-en-nopic",
+  "wikipedia_selected": "wikipedia-en-nopic",
+  "wikipedia_alternatives": [
+    {
+      "id": "wikipedia-en-nopic",
+      "filename": "wikipedia_en_all_nopic_2026-06.zim",
+      "size_bytes": 52690706555,
+      "sha256": "441a56d9e05b2d98f8ae9acb7986a513ed47904d73852c92dc6b7d50baa122e5",
+      "notes": "Full English Wikipedia article text without most images. Preferred if the storage budget is accepted."
+    },
+    {
+      "id": "wikipedia-en-mini",
+      "filename": "wikipedia_en_all_mini_2026-09.zim",
+      "size_bytes": 14386799064,
+      "sha256": "350d8956ee3d7abe2839c464c3a983f93d6934a16c7f04b10715b49439dfd349",
+      "notes": "All English articles, introduction and infobox only. Leaves room for updates and extra references."
+    },
+    {
+      "id": "wikipedia-en-top-maxi",
+      "filename": "wikipedia_en_top_maxi_2026-12.zim",
+      "size_bytes": 7748075450,
+      "sha256": "67baf08ea025ef3951e3738db0633037dc335db661121b68323fdc11e231d732",
+      "notes": "Top ~50k articles with images. Incomplete encyclopedia."
+    },
+    {
+      "id": "wikipedia-en-maxi",
+      "filename": "wikipedia_en_all_maxi_2026-08.zim",
+      "size_bytes": 127418087648,
+      "sha256": "34162d18b9f96f494eac48a73a309c72e0bc95d85f76be405d0f5de795854aa6",
+      "notes": "Full Wikipedia with images. Does not fit on a 123 GB drive."
+    }
+  ],
+  "assets": [
+    {
+      "id": "wikipedia-en-nopic",
+      "filename": "wikipedia_en_all_nopic_2026-06.zim",
+      "dest": "knowledge/wikipedia",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_all_nopic_2026-06.zim",
+      "size_bytes": 52690706555,
+      "sha256": "441a56d9e05b2d98f8ae9acb7986a513ed47904d73852c92dc6b7d50baa122e5",
+      "license": "CC BY-SA 4.0",
+      "version": "2026-06",
+      "review_required": false
+    },
+    {
+      "id": "wikipedia-en-medicine",
+      "filename": "wikipedia_en_medicine_maxi_2026-10.zim",
+      "dest": "knowledge/medical",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_medicine_maxi_2026-10.zim",
+      "size_bytes": 1864210320,
+      "sha256": "9a1570f2f346aa18694ee520e0483f19b7447f69e0970e2f727c53ccf0dcc7d6",
+      "license": "CC BY-SA 4.0",
+      "version": "2026-10"
+    },
+    {
+      "id": "wikipedia-en-physics",
+      "filename": "wikipedia_en_physics_maxi_2026-10.zim",
+      "dest": "knowledge/engineering",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_physics_maxi_2026-10.zim",
+      "size_bytes": 911983158,
+      "sha256": "2751c32efda00e18093e7ff4934269fcf916b6f0c7e5f2304efa83699d25442f",
+      "license": "CC BY-SA 4.0",
+      "version": "2026-10"
+    },
+    {
+      "id": "wikipedia-en-mathematics",
+      "filename": "wikipedia_en_mathematics_maxi_2026-12.zim",
+      "dest": "knowledge/engineering",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_mathematics_maxi_2026-12.zim",
+      "size_bytes": 979224479,
+      "sha256": "4dd52e0c04faff606d7889c84c6652b9f0b15f7613cceb33e90c555a89ce3abe",
+      "license": "CC BY-SA 4.0",
+      "version": "2026-12"
+    },
+    {
+      "id": "wikipedia-en-computer",
+      "filename": "wikipedia_en_computer_maxi_2026-12.zim",
+      "dest": "knowledge/software",
+      "url": "https://download.kiwix.org/zim/wikipedia/wikipedia_en_computer_maxi_2026-12.zim",
+      "size_bytes": 1080883958,
+      "sha256": "37fca94f5884b7de8dbc143dd7a93d4a6b0dd47edff036cf6ab36327a86a5fd7",
+      "license": "CC BY-SA 4.0",
+      "version": "2026-12"
+    },
+    {
+      "id": "wikibooks-en",
+      "filename": "wikibooks_en_all_maxi_2026-10.zim",
+      "dest": "knowledge/engineering",
+      "url": "https://download.kiwix.org/zim/wikibooks/wikibooks_en_all_maxi_2026-10.zim",
+      "size_bytes": 4739739728,
+      "sha256": "835014cde2c385f80a6388847fb8962429966a3a64a03b58552f1684cc83e7c8",
+      "license": "CC BY-SA 4.0",
+      "version": "2026-10"
+    },
+    {
+      "id": "appropedia-en",
+      "filename": "appropedia_en_all_maxi_2026-02.zim",
+      "dest": "knowledge/water",
+      "url": "https://download.kiwix.org/zim/other/appropedia_en_all_maxi_2026-02.zim",
+      "size_bytes": 581641351,
+      "sha256": "dcf200ba723c27397e1c9a2e4891ff91fa13993df1fa285315190d8525a53469",
+      "license": "CC BY-SA",
+      "version": "2026-02"
+    },
+    {
+      "id": "zimgit-water",
+      "filename": "zimgit-water_en_2024-08.zim",
+      "dest": "knowledge/water",
+      "url": "https://download.kiwix.org/zim/other/zimgit-water_en_2024-08.zim",
+      "size_bytes": 20924451,
+      "sha256": "392c7bc970a44fddd61dd17f6eabf1f4e21936f2d5c27c83093e1dc475cb56b6",
+      "license": "see ZIM metadata",
+      "version": "2024-08"
+    },
+    {
+      "id": "survivors-en",
+      "filename": "survivors_en_all_maxi_2026-12.zim",
+      "dest": "knowledge/agriculture",
+      "url": "https://download.kiwix.org/zim/other/survivors_en_all_maxi_2026-12.zim",
+      "size_bytes": 94953430,
+      "sha256": "9748180941e5fa65b336d1a4f0080dd405d64052d13e60ed998fc0e0a89442e6",
+      "license": "see ZIM metadata",
+      "version": "2026-12"
+    },
+    {
+      "id": "scoutwiki-en",
+      "filename": "scoutwiki_en_all_maxi_2026-07a.zim",
+      "dest": "knowledge/agriculture",
+      "url": "https://download.kiwix.org/zim/other/scoutwiki_en_all_maxi_2026-07a.zim",
+      "size_bytes": 25627238,
+      "sha256": "dbe30b2b6b9f9a9726e80f4d24f45a0e6214ebdb90d8d439b476c7da9834baf3",
+      "license": "see ZIM metadata",
+      "version": "2026-07a",
+      "optional": true
+    },
+    {
+      "id": "mdwiki-en-maxi",
+      "filename": "mdwiki_en_all_maxi_2025-11.zim",
+      "dest": "knowledge/medical",
+      "url": "https://download.kiwix.org/zim/other/mdwiki_en_all_maxi_2025-11.zim",
+      "size_bytes": 2302838768,
+      "sha256": "ee51df7860dbcab8c628aad32cf9972726ab708d784cdaf3e217d596920edf80",
+      "license": "CC BY-SA",
+      "version": "2025-11",
+      "optional": true,
+      "notes": "Medical encyclopedia with images. Optional because WikiMed already covers medicine and the nopic budget is tight."
+    },
+    {
+      "id": "python-docs",
+      "filename": "python-3.13-docs-html.zip",
+      "dest": "knowledge/software",
+      "url": "https://docs.python.org/3.13/archives/python-3.13-docs-html.zip",
+      "size_bytes": 12107293,
+      "sha256": "11a414e7d5187c50388a8b5ccaddd32692fbb6754e13eb2b4a0ed4005422ef2e",
+      "license": "PSF-2.0",
+      "version": "3.13",
+      "notes": "Official HTML documentation archive. SHA-256 recorded after the first verified download."
+    },
+    {
+      "id": "sqlite-docs",
+      "filename": "sqlite-doc-3550000.zip",
+      "dest": "knowledge/software",
+      "url": "https://www.sqlite.org/2026/sqlite-doc-3550000.zip",
+      "size_bytes": 12010735,
+      "sha3_256": "0d721b097fd32bd7934905143652334c48d2b5ecd56f3af14041366cb48b36a5",
+      "license": "blessing",
+      "version": "3.55.0"
+    },
+    {
+      "id": "node-source-docs",
+      "filename": "node-v26.15.1.tar.gz",
+      "dest": "knowledge/software",
+      "url": "https://nodejs.org/dist/v26.15.1/node-v26.15.1.tar.gz",
+      "size_bytes": 130843924,
+      "sha256": "3808a6e303b9b02b02e559560489b21ea4e893defa0fbe2e99340ca551b928aa",
+      "license": "MIT",
+      "version": "v26.15.1",
+      "notes": "Official Node.js source archive, used because Node no longer publishes a standalone HTML docs tarball. API markdown lives under doc/api."
+    }
+  ]
+}

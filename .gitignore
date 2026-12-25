@@ -1,0 +1,49 @@
+# Downloaded assets and large binaries live on the USB drives, never in Git.
+/assets/
+/downloads/
+*.gguf
+*.zim
+*.tar.gz
+*.tar.xz
+*.zip
+*.7z
+*.AppImage
+*.dmg
+*.whl
+*.part
+*.partial
+
+# Runtime extracts, caches, logs, and local state
+/work/
+/staging/
+/logs/
+*.log
+.cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+node_modules/
+npm-cache/
+.npm/
+
+# Machine-specific and secret files
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+config/local.json
+.outpost-local.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.Spotlight-V100
+.fseventsd
+.Trashes
+*.swp
+*~
