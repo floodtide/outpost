@@ -5,7 +5,7 @@ from pathlib import Path
 
 from src.common import human_bytes
 from src.drives import free_space_ok, inspect_mount
-from src.inference import context_size, gpu_layers
+from src.inference import cache_ram_mib, context_size, gpu_layers, is_llama_command
 
 
 class SpaceAndInferenceTests(unittest.TestCase):
@@ -37,3 +37,14 @@ class SpaceAndInferenceTests(unittest.TestCase):
         # gpu_layers reads the real host. On this Intel iMac it should be 0 unless overridden.
         self.assertEqual(gpu_layers(override=0), 0)
         self.assertEqual(gpu_layers(override=12), 12)
+
+    def test_cache_ram_profiles(self):
+        self.assertEqual(cache_ram_mib(32 * 1024 ** 3), 1024)
+        self.assertEqual(cache_ram_mib(16 * 1024 ** 3), 512)
+        self.assertEqual(cache_ram_mib(8 * 1024 ** 3), 0)
+
+    def test_llama_command_detection(self):
+        self.assertTrue(is_llama_command("/tmp/.outpost/work/inference/macos-arm64/llama-b13705/llama-server -m model.gguf"))
+        self.assertTrue(is_llama_command("llama-cli -m model.gguf"))
+        self.assertFalse(is_llama_command("python3 outpost.py serve qwen"))
+        self.assertFalse(is_llama_command("Cursor Helper"))
