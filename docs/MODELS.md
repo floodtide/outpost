@@ -12,7 +12,11 @@ Launch:
 python3 outpost.py chat muse
 python3 outpost.py serve qwen
 python3 outpost.py chat gemma
+python3 outpost.py code
+python3 outpost.py code --model qwen
 ```
+
+`code` launches OpenCode against a model already started with `serve`.
 
 Only one model is loaded at a time. Stop `chat` or `serve` before starting another model. Context size defaults to 8192 tokens on a 32 GB machine, 4096 on 16 GB, and 2048 on 8 GB. Override with `--ctx` and `--ngl`.
 

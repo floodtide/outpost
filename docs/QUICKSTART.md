@@ -31,6 +31,23 @@ python3 outpost.py serve muse
 
 7. Open `http://127.0.0.1:8080` for the bundled llama.cpp browser interface.
 
+Command-line chat:
+
+```bash
+python3 outpost.py chat muse
+python3 outpost.py chat qwen
+python3 outpost.py chat gemma
+```
+
+OpenCode, after `extract` and `serve`:
+
+```bash
+python3 outpost.py code
+python3 outpost.py code --model qwen
+```
+
+Every subcommand is listed in [CLI](CLI.md).
+
 ## Create a Python project offline
 
 Extract the portable Python runtime for this computer into a local working directory, then:

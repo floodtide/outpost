@@ -4,6 +4,11 @@ Run this about once a month:
 
 ```bash
 python3 outpost.py maintenance
+python3 outpost.py doctor
+python3 outpost.py status
+python3 outpost.py verify
+python3 outpost.py test
+python3 outpost.py update --check
 ```
 
 The command inspects both drives, verifies checksums, runs the lightweight test suite, reports pinned versions, and writes a dated report.

@@ -30,4 +30,8 @@ The python.org macOS installer may lack CA certificates. OUTPOST falls back to `
 
 ## llama-server will not start
 
-Confirm the model file is present, only one llama.cpp process is running, port 8080 is free, and the extracted llama.cpp binary matches this CPU architecture.
+Confirm the model file is present, only one llama.cpp process is running, port 8080 is free, and the extracted llama.cpp binary matches this CPU architecture. Run `python3 outpost.py extract` if the binary is missing.
+
+## OpenCode will not start
+
+Run `python3 outpost.py extract`, start the matching model with `python3 outpost.py serve muse` or another model ID, then run `python3 outpost.py code`. If the model is not being served, `code` exits and prints the matching `serve` command. See [CLI](CLI.md).

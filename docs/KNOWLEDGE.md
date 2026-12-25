@@ -10,6 +10,7 @@ Open Wikipedia with:
 
 ```bash
 python3 outpost.py wiki
+python3 outpost.py index
 ```
 
 Authoritative manuals and government or university publications should be preferred over AI-generated guidance. Version one does not include a vector database or RAG pipeline.

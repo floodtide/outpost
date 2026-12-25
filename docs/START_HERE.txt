@@ -19,8 +19,10 @@ OUTPOST/docs/              full documentation
 If this computer already has Python 3
 ------------------------------------
   cd to this drive's OUTPOST/project directory
+  python3 outpost.py --help
   python3 outpost.py doctor
   python3 outpost.py status
+  python3 outpost.py extract
 
 If this computer does not have Python
 -------------------------------------
@@ -49,12 +51,21 @@ The API is:
   http://127.0.0.1:8080/v1
 
 Interactive terminal chat:
+  python3 outpost.py chat muse
+  python3 outpost.py chat qwen
   python3 outpost.py chat gemma
+
+OpenCode, after extract and serve:
+  python3 outpost.py code
+  python3 outpost.py code --model qwen
 
 Open Wikipedia
 --------------
   python3 outpost.py wiki
   then open http://127.0.0.1:8081
+
+Full CLI reference:
+  OUTPOST/docs/CLI.md
 
 Verify this drive
 -----------------

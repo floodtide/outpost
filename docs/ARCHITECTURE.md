@@ -8,7 +8,7 @@ Each USB drive contains `OUTPOST/`, a complete copy of models, runtimes, tools, 
 
 ## CLI
 
-`outpost.py` dispatches to small Python modules:
+`outpost.py` is the operator interface. See [CLI](CLI.md) for every subcommand. It dispatches to small Python modules:
 
 - `src/drives.py` finds and validates mounted exFAT USB volumes
 - `src/download.py` streams files to the primary drive with resume and retries
