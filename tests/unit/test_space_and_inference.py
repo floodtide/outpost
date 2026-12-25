@@ -5,7 +5,7 @@ from pathlib import Path
 
 from src.common import human_bytes
 from src.drives import free_space_ok, inspect_mount
-from src.inference import cache_ram_mib, context_size, gpu_layers, is_llama_command
+from src.inference import cache_ram_mib, context_size, gpu_layers, is_llama_command, serve_usage_lines
 
 
 class SpaceAndInferenceTests(unittest.TestCase):
@@ -48,3 +48,15 @@ class SpaceAndInferenceTests(unittest.TestCase):
         self.assertTrue(is_llama_command("llama-cli -m model.gguf"))
         self.assertFalse(is_llama_command("python3 outpost.py serve qwen"))
         self.assertFalse(is_llama_command("Cursor Helper"))
+
+    def test_serve_usage_lines(self):
+        self.assertEqual(
+            serve_usage_lines(8080),
+            [
+                "Command-line chat:",
+                "  python3 outpost.py chat muse",
+                "  python3 outpost.py chat qwen",
+                "Web chat: http://127.0.0.1:8080",
+            ],
+        )
+        self.assertIn("http://127.0.0.1:8081", serve_usage_lines(8081)[-1])

@@ -225,6 +225,15 @@ def build_cli_args(
     return args
 
 
+def serve_usage_lines(port: int = 8080) -> List[str]:
+    return [
+        "Command-line chat:",
+        "  python3 outpost.py chat muse",
+        "  python3 outpost.py chat qwen",
+        "Web chat: http://127.0.0.1:%s" % port,
+    ]
+
+
 def ram_warning(model_id: str) -> Optional[str]:
     ram = total_ram_bytes() or 0
     gb = ram / (1024 ** 3)
@@ -263,6 +272,7 @@ def run_server(
         print(warning, file=sys.stderr)
     args = build_server_args(drive, model_id, ctx=ctx, ngl=ngl, host=host, port=port)
     print("OpenAI-compatible API: http://127.0.0.1:%s/v1" % port, file=sys.stderr)
-    print("Browser UI is served by llama-server when the bundled web UI is present.", file=sys.stderr)
+    for line in serve_usage_lines(port):
+        print(line, file=sys.stderr)
     print("Running:", " ".join(args), file=sys.stderr)
     return subprocess.call(args)
