@@ -5,8 +5,8 @@
     "Muse Glimmer 1.5 text architecture has been in llama.cpp since August 2026. Vision/video projector type muse-glimmer-1.5 landed in official llama.cpp b13489 on 2026-12-19.",
     "Qwen3.8-27B GGUF reports architecture qwen35. Official llama.cpp includes qwen35 support.",
     "Gemma 4 12B GGUF reports architecture gemma4. Official llama.cpp includes gemma4 support.",
-    "This development iMac is Intel x86_64 with 8 GiB RAM. Muse and Qwen cannot run here. Gemma 12B Q4_K_M is 7.12 GB of weights and is also unlikely to fit in 8 GiB.",
-    "A second Mac with Apple Silicon and 32 GB RAM is the intended inference machine for Muse and Qwen.",
+    "An 8 GiB machine cannot run Muse or Qwen. Gemma 12B Q4_K_M is 7.12 GB of weights and is also unlikely to fit in 8 GiB.",
+    "Muse and Qwen inference is intended for a machine with about 32 GB RAM, preferably Apple Silicon.",
     "Official llama.cpp release b13705 ships macos-arm64, ubuntu-x64 CPU, and win-cpu-x64. It does not ship macos-x64. The last official Intel Mac binary found is b13171 from 2026-12-11, which predates Muse Glimmer 1.5 vision support.",
     "Hybrid SWA KV-cache flags for Muse Glimmer 1.5 (--cache-type-k-swa / --cache-type-v-swa) were still an open llama.cpp PR as of 2026-12-23. Default FP16 KV cache remains usable."
   ],

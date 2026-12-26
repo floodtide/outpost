@@ -59,7 +59,7 @@ def context_size(ram_bytes: Optional[int], override: Optional[int] = None) -> in
     ram = ram_bytes or 0
     gb = ram / (1024 ** 3)
     if gb >= 30:
-        return 8192
+        return 32768
     if gb >= 16:
         return 4096
     return 2048

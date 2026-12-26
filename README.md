@@ -8,7 +8,7 @@ This Git repository is the source of truth for building, verifying, and recoveri
 
 The repository contains the CLI, manifests, tests, and documentation. The two USB drives hold the provisioned offline environment, including Wikipedia nopic.
 
-Inference of Muse and Qwen still needs the 32 GB Apple Silicon Mac. This Intel iMac is used for provisioning and maintenance.
+Muse and Qwen inference needs about 32 GB RAM. An 8 GB machine can provision and maintain the drives, but cannot run those models.
 
 ## Requirements
 
@@ -16,7 +16,7 @@ Inference of Muse and Qwen still needs the 32 GB Apple Silicon Mac. This Intel i
 - A machine that can mount those drives
 - For Muse and Qwen inference: about 32 GB RAM, preferably Apple Silicon
 - For Gemma 12B: about 16 GB RAM
-- This Intel iMac has 8 GB RAM and is used for provisioning and maintenance, not for 27B/30B inference
+- For provisioning and maintenance: any machine that can mount the drives. 8 GB RAM is enough for that work and is not enough for 27B/30B inference
 
 ## Commands
 
@@ -44,7 +44,7 @@ See [CLI](docs/CLI.md) for every subcommand and flag. On a clean computer, use `
 
 ## Drive names
 
-The original plan used `/Volumes/OUTPOST_A` and `/Volumes/OUTPOST_B`. The currently attached drives are `/Volumes/OUTPOST1` and `/Volumes/OUTPOST2`. OUTPOST detects mounted volumes named `OUTPOST*` and never creates a missing `/Volumes` directory.
+OUTPOST detects mounted volumes named `OUTPOST*`, including `OUTPOST_A`, `OUTPOST_B`, `OUTPOST1`, and `OUTPOST2`. It never creates a missing `/Volumes` directory.
 
 ## Documentation
 

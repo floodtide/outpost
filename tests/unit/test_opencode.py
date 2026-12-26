@@ -1,16 +1,21 @@
 import json
+import os
+import tempfile
 import threading
 import unittest
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
 
+from src.drives import Drive
 from src.inference import InferenceError
-from src.opencode import require_served_model
+from src.opencode import prepare_config, require_served_model, served_context_size
 
 
 class HealthHandler(BaseHTTPRequestHandler):
     health_status = 200
     health_body = {"status": "ok"}
-    models_body = {"data": [{"id": "muse"}]}
+    models_body = {"data": [{"id": "muse", "meta": {"n_ctx": 32768}}]}
+    props_body = {"n_ctx": 32768}
 
     def log_message(self, format, *args):
         return
@@ -26,6 +31,14 @@ class HealthHandler(BaseHTTPRequestHandler):
             return
         if self.path == "/v1/models":
             body = json.dumps(self.models_body).encode("utf-8")
+            self.send_response(200)
+            self.send_header("Content-Type", "application/json")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            self.wfile.write(body)
+            return
+        if self.path == "/props":
+            body = json.dumps(self.props_body).encode("utf-8")
             self.send_response(200)
             self.send_header("Content-Type", "application/json")
             self.send_header("Content-Length", str(len(body)))
@@ -76,3 +89,29 @@ class OpenCodeServerCheckTests(unittest.TestCase):
         with self.assertRaises(InferenceError) as raised:
             require_served_model("muse", api_base=api_base)
         self.assertIn("still loading", str(raised.exception))
+
+    def test_served_context_size_from_props(self):
+        api_base = self.start_server(HealthHandler)
+        self.assertEqual(served_context_size(api_base), 32768)
+
+    def test_prepare_config_uses_served_context(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mount = Path(tmp)
+            drive = Drive(
+                name="OUTPOST1",
+                mount=mount,
+                role="primary",
+                filesystem="exfat",
+                total_bytes=0,
+                free_bytes=0,
+                used_bytes=0,
+            )
+            os.environ["OUTPOST_REPO"] = str(Path(__file__).resolve().parents[2])
+            try:
+                config_dir = prepare_config(drive, model_id="qwen", context_size=32768)
+            finally:
+                os.environ.pop("OUTPOST_REPO", None)
+            payload = json.loads((config_dir / "opencode.json").read_text(encoding="utf-8"))
+            self.assertEqual(payload["model"], "llamacpp/qwen")
+            self.assertEqual(payload["providers"]["llamacpp"]["models"]["muse"]["limit"]["context"], 32768)
+            self.assertEqual(payload["providers"]["llamacpp"]["models"]["qwen"]["limit"]["context"], 32768)

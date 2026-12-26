@@ -88,7 +88,9 @@ python3 outpost.py code
 python3 outpost.py code --model qwen
 ```
 
-`code` uses the isolated OpenCode config on the drive and talks to `http://127.0.0.1:8080/v1`. The default model is `muse`. `--model` can be `muse`, `qwen`, or `gemma`. Start `serve` with the same model first. If that model is not being served, `code` exits with a message that names the matching `serve` command.
+`code` uses the isolated OpenCode config on the drive and talks to `http://127.0.0.1:8080/v1`. The default model is `muse`. `--model` can be `muse`, `qwen`, or `gemma`. Start `serve` with the same model first. If that model is not being served, `code` exits with a message that names the matching `serve` command. OpenCode is configured with the context size currently served by llama.cpp.
+
+OpenCode uses the current working directory as its workspace. Start `serve` from `OUTPOST/project`, then `cd` to the project you want to edit and run `outpost.py code` by full path. On a 32 GB Apple Silicon Mac, give Muse one small coding task at a time. See [Models](MODELS.md).
 
 ## Wikipedia
 

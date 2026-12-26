@@ -22,7 +22,7 @@
             "output": ["text"]
           },
           "limit": {
-            "context": 8192,
+            "context": 32768,
             "output": 4096
           }
         },
@@ -35,7 +35,7 @@
             "output": ["text"]
           },
           "limit": {
-            "context": 8192,
+            "context": 32768,
             "output": 4096
           }
         },
@@ -48,7 +48,7 @@
             "output": ["text"]
           },
           "limit": {
-            "context": 8192,
+            "context": 32768,
             "output": 4096
           }
         }

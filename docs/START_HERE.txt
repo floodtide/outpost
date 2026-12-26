@@ -56,8 +56,12 @@ Interactive terminal chat:
   python3 outpost.py chat gemma
 
 OpenCode, after extract and serve:
-  python3 outpost.py code
-  python3 outpost.py code --model qwen
+  cd to the project you want to edit
+  python3 /path/to/OUTPOST/project/outpost.py code
+  python3 /path/to/OUTPOST/project/outpost.py code --model qwen
+
+On a 32 GB Apple Silicon Mac, give Muse one small coding
+task at a time. See OUTPOST/docs/MODELS.md.
 
 Open Wikipedia
 --------------

@@ -23,15 +23,21 @@ def config_dir(drive: Drive) -> Path:
     return drive.outpost_root / "tools" / "opencode" / "config"
 
 
-def prepare_config(drive: Drive, model_id: str = "muse") -> Path:
+def prepare_config(drive: Drive, model_id: str = "muse", context_size: int | None = None) -> Path:
     dest = config_dir(drive)
     dest.mkdir(parents=True, exist_ok=True)
     src = repo_root() / "config" / "opencode" / "opencode.json"
     target = dest / "opencode.json"
-    text = src.read_text(encoding="utf-8")
-    if model_id != "muse":
-        text = text.replace('"model": "llamacpp/muse"', f'"model": "llamacpp/{model_id}"')
-    target.write_text(text, encoding="utf-8")
+    payload = json.loads(src.read_text(encoding="utf-8"))
+    payload["model"] = f"llamacpp/{model_id}"
+    models = payload.get("providers", {}).get("llamacpp", {}).get("models", {})
+    if context_size:
+        for model in models.values():
+            limit = model.setdefault("limit", {})
+            limit["context"] = int(context_size)
+            output = int(limit.get("output") or 4096)
+            limit["output"] = min(output, max(512, int(context_size) // 2))
+    target.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     return dest
 
 
@@ -46,6 +52,30 @@ def _get_json(url: str, timeout: float = 2.0) -> Any:
     request = urllib.request.Request(url)
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return json.loads(response.read().decode("utf-8"))
+
+
+def served_context_size(api_base: str = DEFAULT_API_BASE) -> int | None:
+    try:
+        props = _get_json(api_base.rstrip("/") + "/props")
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, OSError, json.JSONDecodeError):
+        props = None
+    if isinstance(props, dict):
+        n_ctx = props.get("n_ctx")
+        if not n_ctx:
+            settings = props.get("default_generation_settings") or {}
+            n_ctx = settings.get("n_ctx")
+        if n_ctx:
+            return int(n_ctx)
+    try:
+        payload = _get_json(api_base.rstrip("/") + "/v1/models")
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, OSError, json.JSONDecodeError):
+        return None
+    for item in list(payload.get("data") or []) + list(payload.get("models") or []):
+        meta = item.get("meta") or {}
+        n_ctx = meta.get("n_ctx") or item.get("n_ctx")
+        if n_ctx:
+            return int(n_ctx)
+    return None
 
 
 def served_model_ids(api_base: str = DEFAULT_API_BASE) -> list[str]:
@@ -105,7 +135,7 @@ def require_served_model(model_id: str, api_base: str = DEFAULT_API_BASE) -> Non
 
 def run_opencode(drive: Drive, model_id: str = "muse", extra_args: list[str] | None = None) -> int:
     require_served_model(model_id)
-    prepare_config(drive, model_id=model_id)
+    prepare_config(drive, model_id=model_id, context_size=served_context_size())
     binary = find_opencode()
     env = os.environ.copy()
     env["OPENCODE_CONFIG_DIR"] = str(config_dir(drive))

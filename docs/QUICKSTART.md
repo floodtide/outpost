@@ -39,12 +39,15 @@ python3 outpost.py chat qwen
 python3 outpost.py chat gemma
 ```
 
-OpenCode, after `extract` and `serve`:
+OpenCode, after `extract` and `serve`. Change to the project you want to edit first, then launch OpenCode with the full path to `outpost.py`:
 
 ```bash
-python3 outpost.py code
-python3 outpost.py code --model qwen
+cd /path/to/your/project
+python3 /Volumes/OUTPOST1/OUTPOST/project/outpost.py code
+python3 /Volumes/OUTPOST1/OUTPOST/project/outpost.py code --model qwen
 ```
+
+On a 32 GB Apple Silicon Mac, give Muse one small coding task at a time. See [Models](MODELS.md) for the local development workflow.
 
 Every subcommand is listed in [CLI](CLI.md).
 

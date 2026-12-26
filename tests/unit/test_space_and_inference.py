@@ -28,13 +28,13 @@ class SpaceAndInferenceTests(unittest.TestCase):
                 os.environ.pop("OUTPOST_ALLOW_NONSTANDARD_MOUNTS", None)
 
     def test_context_profiles(self):
-        self.assertEqual(context_size(32 * 1024 ** 3), 8192)
+        self.assertEqual(context_size(32 * 1024 ** 3), 32768)
         self.assertEqual(context_size(16 * 1024 ** 3), 4096)
         self.assertEqual(context_size(8 * 1024 ** 3), 2048)
         self.assertEqual(context_size(32 * 1024 ** 3, override=1024), 1024)
 
-    def test_cpu_gpu_default_on_intel(self):
-        # gpu_layers reads the real host. On this Intel iMac it should be 0 unless overridden.
+    def test_cpu_gpu_layer_overrides(self):
+        # gpu_layers reads the real host. Assert override values so the test does not depend on the current CPU.
         self.assertEqual(gpu_layers(override=0), 0)
         self.assertEqual(gpu_layers(override=12), 12)
 
